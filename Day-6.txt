@@ -1,0 +1,5 @@
+for loop is a numerical loop which is used an u known the number of iterations preciously and it follows : "sss" (start,stop,step).
+
+	user in two ways for i in range for numericals and intervals.
+	
+	for i in is used in iteration throw elemnts of (string,list,set,tuple)
